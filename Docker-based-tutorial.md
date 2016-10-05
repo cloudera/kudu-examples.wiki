@@ -1,3 +1,7 @@
+# NOTE: this page is out of date
+
+The Docker image described below is no longer maintained. Please try the Kudu Quick Start VM instead: https://kudu.apache.org/docs/quickstart.html
+
 
 Preliminary setup
 =================
